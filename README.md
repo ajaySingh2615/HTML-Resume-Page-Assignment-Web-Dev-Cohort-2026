@@ -55,7 +55,7 @@ No CSS is used; spacing and alignment come from default browser styling so the l
 
 ## Demo
 
-- **Live link:** _(Add your deployed URL here if you host the page on GitHub Pages, Netlify, etc.)_
+- **Live link:** https://ajaysingh2615.github.io/HTML-Resume-Page-Assignment-Web-Dev-Cohort-2026/
 
 ---
 
